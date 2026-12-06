@@ -1,0 +1,19 @@
+
+1. From Coders to Orchestrators and Reviewers
+
+• Code Review and QA: Instead of typing boilerplate code, engineers carefully review, test, and debug what the AI generates. They look for subtle security vulnerabilities, memory leaks, and logic flaws that AI might miss.
+• Defining Intent and Constraints: Engineers spend more time writing clear specifications, architectural guidelines, and edge-case boundaries so the AI knows what to build and why (rather than just churning out syntax).
+• Prompt and Workflow Engineering: Setting up pipelines, integrating models into systems, and managing multi-agent coding tools become part of the daily workflow.
+
+2. High-Level System Architecture and Design
+
+• System Design: Engineers focus on how different microservices, databases, and third-party APIs fit together, ensuring the system doesn't accumulate redundant code or "cognitive debt".
+• Deciding What to Build: They evaluate real customer needs, product value, and business goals, deciding if a feature should even exist rather than just coding it because it is easy.
+
+3. Human-Centric Responsibilities
+
+• Complex Problem-Solving and Judgment: Deciding when it is safe to ship or deploy, handling real-world third-party dependencies, and making high-stakes trade-offs remain strictly human domains.
+• Collaboration and Mentorship: Engineering has become more social and communicative. SWEs gather requirements from stakeholders, align teams, and mentor junior engineers who are navigating the shift away from basic ticket execution.
+
+
+
